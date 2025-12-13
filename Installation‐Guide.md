@@ -38,7 +38,7 @@ Raspberry Pi GPIO (BCM)
 │  GND ─── Common Ground │
 │  3.3V/5V ─ Power       │
 └────────────────────────┘
-text```
+```
 Software Installation
 Option A: Quick Start (Recommended)
 Clone the repository:
