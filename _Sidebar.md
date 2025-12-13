@@ -1,3 +1,3 @@
-* [Installation Guide](Installation-Guide)
-* [API Reference](API-Reference)
+* [Installation-Guide](Installation-Guide)
+* [API-Reference](API-Reference)
 * [Troubleshooting](Troubleshooting)
