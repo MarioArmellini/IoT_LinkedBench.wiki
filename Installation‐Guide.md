@@ -1,6 +1,6 @@
 # Hardware & Installation Guide
 
-## 🔧 Hardware Requirements
+## Hardware Requirements
 
 ### Components List
 * **Raspberry Pi** (3B+, 4, or 5) with Raspberry Pi OS.
@@ -38,3 +38,46 @@ Raspberry Pi GPIO (BCM)
 │  GND ─── Common Ground │
 │  3.3V/5V ─ Power       │
 └────────────────────────┘
+
+Software Installation
+Option A: Quick Start (Recommended)
+Clone the repository:
+
+Bash
+
+git clone [https://github.com/yourusername/linkedbench-iot.git](https://github.com/yourusername/linkedbench-iot.git)
+cd linkedbench-iot
+Run the automated installer:
+
+Bash
+
+sudo bash install.sh
+This script updates packages, enables I2C, installs Python dependencies, and sets up permissions.
+
+Reboot:
+
+Bash
+
+sudo reboot
+
+Configuration
+The system is controlled by the config.ini file in the root directory.
+
+[bench]
+bench_id = BENCH_001    # Unique identifier for this unit
+
+[mqtt]
+enabled = true
+broker = test.mosquitto.org
+port = 1883
+
+[api]
+port = 5000             # REST API listening port
+
+[display]
+i2c_address = 0x27      # Check with 'i2cdetect -y 1'
+
+Running the Application
+Manual Run (Debug Mode)
+
+python3 linkedbench.py --debug
