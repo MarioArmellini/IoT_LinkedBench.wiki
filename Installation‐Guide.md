@@ -107,4 +107,5 @@ sudo systemctl start linkedbench
 sudo systemctl enable linkedbench
 
 # Check logs
-sudo journalctl -u linkedbench -f```
+sudo journalctl -u linkedbench -f
+```
