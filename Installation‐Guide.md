@@ -98,7 +98,7 @@ i2c_address = 0x27      # Check with 'i2cdetect -y 1'
 ```Bash
 python3 linkedbench.py --debug
 ```
-### Running as a System Service (Background)ç
+### Running as a System Service (Background)
 ```Bash
 # Start service
 sudo systemctl start linkedbench
