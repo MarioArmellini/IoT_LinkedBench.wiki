@@ -7,3 +7,4 @@ The project demonstrates a complete end-to-end IoT solution including hardware i
 > 📘 This Wiki contains the extended documentation of the LinkedBench IoT System.  
 > For an overview, installation instructions and quick start, refer to the
 > **README.md** in the main repository.
+README.md
