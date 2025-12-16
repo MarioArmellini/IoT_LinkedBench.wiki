@@ -1,4 +1,4 @@
 * [Home](Home)
 * [Installation-Guide](Installation-Guide)
-* [API-Reference](API-Reference)
+* [System Architecture](System Architecture)
 * [Troubleshooting](Troubleshooting)
