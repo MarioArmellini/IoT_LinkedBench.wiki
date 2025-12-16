@@ -5,6 +5,22 @@
 - Pressure plates detect physical presence
 - Mode button allows user interaction
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Componente | Tipo | Interfaz | Pin BCM | Propósito
+-- | -- | -- | -- | --
+Pressure Plate 1 | Sensor | GPIO | 18 | Detectar presencia
+Pressure Plate 2 | Sensor | GPIO | 16 | Detectar presencia
+Mode Button | Sensor | GPIO | 22 | Selección de modo
+RGB LED | Actuator | GPIO | 24 | Indicador de estado
+Buzzer | Actuator | GPIO | 5 | Señalización de alerta
+LCD Display | Actuator | I2C | 0x3E | Mostrar estado
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 ## Actuators
 
 - RGB LED indicates system state
