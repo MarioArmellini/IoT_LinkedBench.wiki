@@ -1,5 +1,13 @@
 # REST API
 
+```text
+<!--StartFragment--><html><head></head><body>
+Endpoint | Método | Descripción | Payload ejemplo
+-- | -- | -- | --
+/api/status | GET | Devuelve estado del banco | N/A
+/api/mode | POST | Cambia modo (solo si permitido) | {"mode": "Studying"}
+```
+
 ## GET /api/status
 
 Returns the current bench status.
