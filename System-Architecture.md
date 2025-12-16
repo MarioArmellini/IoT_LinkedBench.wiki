@@ -8,36 +8,43 @@ The LinkedBench system follows a layered and modular architecture designed to se
 
 The system integrates physical sensors and actuators with software services and external interfaces.
 
-flowchart TB
-    subgraph Inputs
-        A[Pressure Plates<br>(GPIO Inputs)]
-        B[Mode Button<br>(GPIO Input)]
-    end
++-------------------+     +----------------------+
+| Pressure Plates   |     | Mode Button          |
+| (GPIO Inputs)     |     | (GPIO Input)         |
++---------+---------+     +----------+-----------+
+          |                       |
+          +-----------------------+
+                          |
+                          v
+                 +----------------------+
+                 | linkedbench2.py      |
+                 | Core System Logic    |
+                 | - State machine      |
+                 | - Thread management  |
+                 | - Occupancy logic    |
+                 +----------+-----------+
+                            |
+        +-------------------+-------------------+
+        |                   |                   |
+        v                   v                   v
++---------------+   +-----------------+   +-----------------+
+| REST API      |   | MQTT Publisher  |   | SQLite Database |
+| (Flask)       |   | (Events/Status) |   | (Local storage) |
++---------------+   +-----------------+   +-----------------+
+        |                   |                   |
+        v                   v                   v
++-------------------+
+| External Clients  |
+| (Browser / Apps)  |
++-------------------+
+        ^
+        |
++-------------------+
+| Actuators         |
+| LED / LCD /       |
+| Buzzer (GPIO/I2C) |
++-------------------+
 
-    subgraph Core
-        C[linkedbench2.py<br>Core System Logic<br>- State machine<br>- Thread management<br>- Occupancy logic]
-    end
-
-    subgraph Services
-        D[REST API<br>(Flask)]
-        E[MQTT Publisher<br>(Events/Status)]
-        F[SQLite Database<br>(Local storage)]
-    end
-
-    G[External Clients<br>(Browser / Apps)]
-    H[Actuators<br>LED / LCD / Buzzer (GPIO/I2C)]
-
-    %% Connections
-    A --> C
-    B --> C
-    C --> D
-    C --> E
-    C --> F
-    D --> G
-    E --> G
-    F --> G
-    H --> C
-    C --> H
 
 ---
 
