@@ -1,10 +1,11 @@
 # REST API
 
 ```text
-Endpoint | Método | Descripción | Payload ejemplo
--- | -- | -- | --
-/api/status | GET | Devuelve estado del banco | N/A
-/api/mode | POST | Cambia modo (solo si permitido) | {"mode": "Studying"}
+| Endpoint    | Método | Descripción                     | Payload ejemplo      |
+| ----------- | ------ | ------------------------------- | ------------------- |
+| /api/status | GET    | Devuelve estado del banco       | N/A                 |
+| /api/mode   | POST   | Cambia modo (solo si permitido) | {"mode": "Studying"}|
+
 ```
 
 ## GET /api/status
