@@ -8,6 +8,7 @@ The LinkedBench system follows a layered and modular architecture designed to se
 
 The system integrates physical sensors and actuators with software services and external interfaces.
 
+```text
 +-------------------+     +----------------------+
 | Pressure Plates   |     | Mode Button          |
 | (GPIO Inputs)     |     | (GPIO Input)         |
@@ -44,7 +45,7 @@ The system integrates physical sensors and actuators with software services and 
 | LED / LCD /       |
 | Buzzer (GPIO/I2C) |
 +-------------------+
-
+```
 
 ---
 
