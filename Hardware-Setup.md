@@ -5,7 +5,7 @@
 - Pressure plates detect physical presence
 - Mode button allows user interaction
 
-```text
+```mermaid
 | Componente       | Tipo      | Interfaz | Pin BCM | Propósito              |
 |-----------------|----------|----------|---------|-----------------------|
 | Pressure Plate 1 | Sensor   | GPIO     | 18      | Detectar presencia    |
