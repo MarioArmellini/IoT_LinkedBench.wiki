@@ -1,4 +1,4 @@
 * [Home](Home)
-* [Installation-Guide](Installation-Guide)
+* [Hardware Setup](Hardware-Setup)
 * [System Architecture](System-Architecture)
 * [Troubleshooting](Troubleshooting)
