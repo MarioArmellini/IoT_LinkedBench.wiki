@@ -8,43 +8,42 @@ The LinkedBench system follows a layered and modular architecture designed to se
 
 The system integrates physical sensors and actuators with software services and external interfaces.
 
-+-------------------+ +----------------------+
-| Pressure Plates | | Mode Button |
-| (GPIO Inputs) | | (GPIO Input) |
-+---------+---------+ +----------+-----------+
-| |
-+---------------+---------------+
-|
-v
-+----------------------+
-| linkedbench2.py |
-| Core System Logic |
-| - State machine |
-| - Thread management |
-| - Occupancy logic |
-+----------+-----------+
-|
-+------------------+-------------------+
-| | |
-v v v
-+---------------+ +-----------------+ +-----------------+
-| REST API | | MQTT Publisher | | SQLite Database |
-| (Flask) | | (Events/Status) | | (Local storage) |
-+---------------+ +-----------------+ +-----------------+
-|
-v
++-------------------+     +----------------------+
+| Pressure Plates   |     | Mode Button          |
+| (GPIO Inputs)     |     | (GPIO Input)         |
++---------+---------+     +----------+-----------+
+          |                       |
+          +---------------+-------+
+                          |
+                          v
+                 +----------------------+
+                 | linkedbench2.py      |
+                 | Core System Logic    |
+                 | - State machine      |
+                 | - Thread management  |
+                 | - Occupancy logic    |
+                 +----------+-----------+
+                            |
++------------------+--------+-------------------+
+|                  |                            |
+v                  v                            v
++---------------+   +-----------------+   +-----------------+
+| REST API      |   | MQTT Publisher  |   | SQLite Database |
+| (Flask)       |   | (Events/Status) |   | (Local storage) |
++---------------+   +-----------------+   +-----------------+
+       |                   |                     |
+       v                   v                     v
 +-------------------+
-| External Clients |
-| (Browser / Apps) |
+| External Clients  |
+| (Browser / Apps)  |
 +-------------------+
-    ^
-    |
+       ^
+       |
 +-------------------+
-| Actuators |
-| LED / LCD / |
+| Actuators         |
+| LED / LCD /       |
 | Buzzer (GPIO/I2C) |
 +-------------------+
-
 
 ---
 
