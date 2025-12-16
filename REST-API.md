@@ -12,6 +12,7 @@ Example response:
   "mode": 1,
   "mode_name": "Available"
 }
+```
 
 ## POST /api/mode
 
