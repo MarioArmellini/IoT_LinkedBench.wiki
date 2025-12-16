@@ -2,3 +2,5 @@
 * [Hardware Setup](Hardware-Setup)
 * [System Architecture](System-Architecture)
 * [State Machine & Logic](State-Machine-&-Logic)
+* [REST API](REST-API)
+* [Future Improvements](Future-Improvements)
