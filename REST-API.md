@@ -1,7 +1,6 @@
 # REST API
 
 ```text
-<!--StartFragment--><html><head></head><body>
 Endpoint | Método | Descripción | Payload ejemplo
 -- | -- | -- | --
 /api/status | GET | Devuelve estado del banco | N/A
